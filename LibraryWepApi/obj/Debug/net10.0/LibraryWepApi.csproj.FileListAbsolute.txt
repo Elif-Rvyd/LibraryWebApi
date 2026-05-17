@@ -1,0 +1,124 @@
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.csproj.AssemblyReference.cache
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.AssemblyInfoInputs.cache
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.AssemblyInfo.cs
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.csproj.CoreCompileInputs.cache
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\appsettings.json
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.staticwebassets.endpoints.json
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.exe
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.deps.json
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.runtimeconfig.json
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.dll
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.pdb
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\MySqlConnector.dll
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\scopedcss\bundle\LibraryWepApi.styles.css
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryW.0176A920.Up2Date
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.dll
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\refint\LibraryWepApi.dll
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.pdb
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.genruntimeconfig.cache
+C:\Users\elifr\source\repos\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\ref\LibraryWepApi.dll
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.csproj.AssemblyReference.cache
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.AssemblyInfoInputs.cache
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.AssemblyInfo.cs
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.csproj.CoreCompileInputs.cache
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.dll
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\refint\LibraryWepApi.dll
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.pdb
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\appsettings.json
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.staticwebassets.endpoints.json
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.exe
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.deps.json
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.runtimeconfig.json
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.dll
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.pdb
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\MySqlConnector.dll
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\scopedcss\bundle\LibraryWepApi.styles.css
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryW.0176A920.Up2Date
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.genruntimeconfig.cache
+C:\Users\elifr\OneDrive\Desktop\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\ref\LibraryWepApi.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.csproj.AssemblyReference.cache
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.AssemblyInfoInputs.cache
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.AssemblyInfo.cs
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.csproj.CoreCompileInputs.cache
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\refint\LibraryWepApi.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.pdb
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\appsettings.Development.json
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\appsettings.json
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.staticwebassets.endpoints.json
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.exe
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.deps.json
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.runtimeconfig.json
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\LibraryWepApi.pdb
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\MySqlConnector.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\scopedcss\bundle\LibraryWepApi.styles.css
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.build.json
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.development.json
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\swae.build.ex.cache
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryW.0176A920.Up2Date
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.genruntimeconfig.cache
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\ref\LibraryWepApi.dll
+C:\Lİbrary Project\LibraryWepApi\LibraryWepApi\obj\Debug\net10.0\LibraryWepApi.sourcelink.json

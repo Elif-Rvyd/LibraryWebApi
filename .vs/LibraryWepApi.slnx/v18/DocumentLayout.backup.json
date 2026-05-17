@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\L\u0130brary Project\\LibraryWepApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D507596-4DE5-EBDD-A7BE-D03B28676676}|LibraryWepApi\\LibraryWepApi.csproj|c:\\l\u0130brary project\\librarywepapi\\librarywepapi\\librarycontrollers\\borrowscontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D507596-4DE5-EBDD-A7BE-D03B28676676}|LibraryWepApi\\LibraryWepApi.csproj|solutionrelative:librarywepapi\\librarycontrollers\\borrowscontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D507596-4DE5-EBDD-A7BE-D03B28676676}|LibraryWepApi\\LibraryWepApi.csproj|c:\\l\u0130brary project\\librarywepapi\\librarywepapi\\librarymodels\\borrowsmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D507596-4DE5-EBDD-A7BE-D03B28676676}|LibraryWepApi\\LibraryWepApi.csproj|solutionrelative:librarywepapi\\librarymodels\\borrowsmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 213,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BorrowsModels.cs",
+              "DocumentMoniker": "C:\\L\u0130brary Project\\LibraryWepApi\\LibraryWepApi\\LibraryModels\\BorrowsModels.cs",
+              "RelativeDocumentMoniker": "LibraryWepApi\\LibraryModels\\BorrowsModels.cs",
+              "ToolTip": "C:\\L\u0130brary Project\\LibraryWepApi\\LibraryWepApi\\LibraryModels\\BorrowsModels.cs",
+              "RelativeToolTip": "LibraryWepApi\\LibraryModels\\BorrowsModels.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:37:55.555Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BorrowsControllers.cs",
+              "DocumentMoniker": "C:\\L\u0130brary Project\\LibraryWepApi\\LibraryWepApi\\LibraryControllers\\BorrowsControllers.cs",
+              "RelativeDocumentMoniker": "LibraryWepApi\\LibraryControllers\\BorrowsControllers.cs",
+              "ToolTip": "C:\\L\u0130brary Project\\LibraryWepApi\\LibraryWepApi\\LibraryControllers\\BorrowsControllers.cs*",
+              "RelativeToolTip": "LibraryWepApi\\LibraryControllers\\BorrowsControllers.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T15:07:24.374Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
